@@ -17,6 +17,14 @@ A lightweight CLI tool to display file contents with encoding support and syntax
 
 ## Installation
 
+### Using Wenget
+
+You can install cate using [Wenget](https://github.com/superyngo/wenget).
+
+```bash
+wenget install cate
+```
+
 ### Quick Install (Recommended)
 
 #### Linux/macOS
