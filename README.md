@@ -4,12 +4,12 @@ A lightweight CLI tool to display file contents with encoding support and syntax
 
 ## Features
 
-- 🎨 **Syntax Highlighting**: Automatic syntax highlighting for 219 languages
+- 🎨 **Syntax Highlighting**: Automatic syntax highlighting for a wide range of languages (run `cate --list-syntaxes` for the full list)
 - 🌍 **Multi-encoding Support**: UTF-8, GBK, Big5, Shift-JIS, and more
 - 🔍 **Smart Detection**: Auto-detects file type and encoding
-- 🎭 **Multiple Themes**: 7 built-in color themes
+- 🎭 **Multiple Themes**: Several built-in color themes (run `cate --list-themes` for the full list)
 - 📝 **Line Numbers**: Optional line number display
-- 🚀 **Lightweight & Fast**: Only 2.1 MB binary size with streaming architecture
+- 🚀 **Lightweight & Fast**: Small binary size with streaming architecture
 - ⚡ **High Performance**: Instant output for large files with line-by-line processing
 - 🔧 **Debug Mode**: Detailed encoding detection information
 - 📋 **Stdin Support**: Read from pipes and redirects with language specification
@@ -180,7 +180,7 @@ Any encoding supported by the `encoding_rs` crate (e.g., EUC-JP, ISO-8859-2, KOI
 
 ## Supported Languages
 
-Syntax highlighting is supported for 219 languages including:
+Syntax highlighting is supported for a wide range of languages, including (run `cate --list-syntaxes` for the full list):
 
 ### Programming Languages
 - Rust, Python, JavaScript, TypeScript
@@ -298,7 +298,7 @@ cargo test -- --nocapture
 
 ### Performance Example
 ```bash
-# 10,000 line file processes in ~0.3 seconds with instant first-line output
+# Large files process with instant first-line output, even at thousands of lines
 cate large_file.rs
 
 # Use --no-highlight to disable syntax highlighting for faster plain text output
@@ -310,15 +310,15 @@ cate large_file.txt --no-highlight
 The name "cate" combines "cat" (the Unix command) with "encoding", making it easy to remember and type.
 
 ### Advantages over regular `cat`:
-- ✅ **Syntax highlighting** for 219 programming languages
-- ✅ **7 beautiful themes** with true color support
+- ✅ **Syntax highlighting** for a wide range of programming languages (see `cate --list-syntaxes`)
+- ✅ **Multiple beautiful themes** with true color support (see `cate --list-themes`)
 - ✅ **Streaming architecture** for instant output on large files
 - ✅ Automatic encoding detection and conversion
 - ✅ Support for non-UTF-8 files (GBK, Big5, Shift-JIS, etc.)
 - ✅ Manual language selection with `-l` flag
 - ✅ Debug mode for troubleshooting encoding issues
 - ✅ Built-in line numbering
-- ✅ Only 2.1 MB binary size
+- ✅ Small binary size
 
 ## License
 

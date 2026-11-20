@@ -19,3 +19,5 @@ test.txt
 
 # claude
 .claude/
+# docs
+docs/tmp/*-scratch/
