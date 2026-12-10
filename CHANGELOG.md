@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+### 2026-12-10
+
+- docs: adopt repo-guides 4.0.0, replacing the frozen repo-docs: `Guide:` line in `CONTEXT.md`; new `AGENTS.md` (instructions template v6) pins every MUST conduct rule of the dev profile; `CLAUDE.md` is the single line `@AGENTS.md`
+
 ### 2026-11-20
 
 - Added docs skeleton: `CONTEXT.md`, `docs/reference/`, `docs/adr/`, `docs/spec/`, `docs/plan/`,
