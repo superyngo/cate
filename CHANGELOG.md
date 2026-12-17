@@ -10,7 +10,7 @@ All notable changes to this project are documented in this file.
 
 ### 2026-12-16
 
-- docs: re-pin to repo-guides 5.1.1 (5.1.0 new SHOULDs docs.backlog-archive/docs.changelog-window/docs.summary-line; 5.1.1 a procedure wording fix): no new MUST, instructions stays v7; threshold checks: BACKLOG Done â¤10 rows, changelog-window not due
+- docs: re-pin to repo-guides 5.1.1 (5.1.0 new SHOULDs docs.backlog-archive/docs.changelog-window/docs.summary-line; 5.1.1 a procedure wording fix): no new MUST, instructions stays v7; threshold checks: BACKLOG Done ≤10 rows, changelog-window not due
 
 ### 2026-12-11
 
@@ -27,17 +27,17 @@ All notable changes to this project are documented in this file.
 - Replaced hard-coded language/theme/size/timing claims in `README.md` with pointers to
   `--list-syntaxes` / `--list-themes` and qualitative phrasing.
 
-## v0.1.0 â v0.4.2 (2025-11-17 â 2025-12-01)
+## v0.1.0 – v0.4.2 (2025-11-17 – 2025-12-01)
 
 Backfilled summary from git tags; no per-release changelog existed before this file.
 
-- **v0.1.0** (2025-11-17) â Initial release: syntax-highlighting `cat` replacement with
+- **v0.1.0** (2025-11-17) — Initial release: syntax-highlighting `cat` replacement with
   multi-encoding support.
-- **v0.1.1** (2025-11-18) â Fixed a build failure on non-Windows platforms.
-- **v0.3.0** (2025-11-26) â Added broken-pipe handling, Ctrl+C support, and third-party license
+- **v0.1.1** (2025-11-18) — Fixed a build failure on non-Windows platforms.
+- **v0.3.0** (2025-11-26) — Added broken-pipe handling, Ctrl+C support, and third-party license
   documentation.
-- **v0.3.1** (2025-11-26) â Version bump only.
-- **v0.4.0** (2025-11-28) â Added TTY detection and a `--color` argument; performance tuning.
-- **v0.4.1** (2025-11-28) â Improved line-number formatting, preserved pipe colors, added shell
+- **v0.3.1** (2025-11-26) — Version bump only.
+- **v0.4.0** (2025-11-28) — Added TTY detection and a `--color` argument; performance tuning.
+- **v0.4.1** (2025-11-28) — Improved line-number formatting, preserved pipe colors, added shell
   profile support.
-- **v0.4.2** (2025-12-01) â Removed pipe detection and simplified color-control logic.
+- **v0.4.2** (2025-12-01) — Removed pipe detection and simplified color-control logic.
