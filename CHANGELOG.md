@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+### 2026-12-26
+
+- docs: update to repo-guides 5.6.1 (instructions v9): facts about the host or another repo are found through the host index
+
 ### 2026-12-25
 
 - docs: re-pin to repo-guides 5.4.0 (instructions v8): the `conduct.approve-change` pin exempts the in-repo records `conduct.record-now` requires; no new MUST, no hunk skipped
